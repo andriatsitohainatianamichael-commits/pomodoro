@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="0">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Studio — Thèmes Aléatoires</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="ambient-bg" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+    </div>
+
+    <header class="top-bar">
+        <div class="logo">
+            <span class="logo-icon">🍅</span>
+            <span>Pomodoro</span><strong>Studio</strong>
+        </div>
+
+        <div class="top-controls">
+            <button id="btn-test-mode" class="icon-btn" title="Mode test rapide (5s / 3s)">⚡ Test</button>
+            <button id="btn-sound" class="icon-btn" title="Activer/Couper le son">🔊</button>
+            <button id="btn-theme" class="theme-random-btn" title="Appliquer un thème aléatoire">
+                <span class="dice-icon">🎲</span>
+                <span id="theme-name">Thème Aléatoire</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="app-container">
+        <div class="status-row">
+            <div class="status-badge" id="status-badge">
+                <span class="pulse-dot"></span>
+                <span id="status-text">Prêt à travailler</span>
+            </div>
+        </div>
+
+        <div class="progress-wrapper">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+
+        <div class="affichage">
+            <div class="bloc travail active-bloc" id="bloc-travail">
+                <span class="bloc-tag">Focus</span>
+                <p class="bloc-title">Travail</p>
+                <p class="timer-display affichageT">25:00</p>
+            </div>
+            <div class="bloc pause" id="bloc-pause">
+                <span class="bloc-tag">Récupération</span>
+                <p class="bloc-title">Repos</p>
+                <p class="timer-display affichageP">05:00</p>
+            </div>
+        </div>
+
+        <div class="container-btns">
+            <button class="btn b1">▶ Commencer</button>
+            <button class="btn b2" disabled>⏸ Pause</button>
+            <button class="btn b3">↺ Réinitialiser</button>
+        </div>
+
+        <div class="stats-panel">
+            <div class="stat-item">
+                <span class="stat-label">Cycles terminés</span>
+                <span class="stat-value" id="cycles-count">0</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-label">Temps de focus</span>
+                <span class="stat-value" id="focus-time">0 min</span>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 by Michael</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
